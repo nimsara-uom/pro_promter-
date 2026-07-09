@@ -1,20 +1,57 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Toastiee
 
-# Run and deploy your AI Studio app
+A clean, minimal teleprompter app for speakers, presenters, and content creators.
 
-This contains everything you need to run your app locally.
+Live demo: https://toastiee.netlify.app/
 
-View your app in AI Studio: https://ai.studio/apps/e296cc2a-f15a-417d-8df2-e5ded4002d29
+## Features
 
-## Run Locally
+- **Smooth scrolling** — auto-scrolls your script at an adjustable speed
+- **Mirror mode** — flips text horizontally for use with teleprompter hardware
+- **Adjustable font size** — scale text from 16px up to 120px
+- **Fullscreen mode** — distraction-free presenting
+- **Elapsed timer** — track how long you've been speaking
+- **Script editor** — paste and edit your script in-app
+- **Persistent settings** — speed, font size, and script are saved in your browser
+- **Keyboard shortcuts** — `Space` to play/pause, `↑ ↓` to scroll manually
+- **Responsive** — works on desktop and mobile
 
-**Prerequisites:**  Node.js
+## Tech Stack
 
+- [React 19](https://react.dev/) + TypeScript
+- [Vite](https://vitejs.dev/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [Motion](https://motion.dev/) for animations
+- [Lucide React](https://lucide.dev/) for icons
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Getting Started
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Start the dev server:**
+   ```bash
+   npm run dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run TypeScript type check |
+
+## Usage
+
+1. Click the **✎ Edit** button and paste your script.
+2. Click **Update Teleprompter** to load it.
+3. Press **▶ Play** (or `Space`) to start scrolling.
+4. Adjust **Speed** and **Size** sliders to your preference.
+5. Toggle **Mirror** if you're using a physical teleprompter reflector.
+6. Use **Full** to go fullscreen for presenting.
